@@ -1,0 +1,5 @@
+/Users/angel/Downloads/LumaStudio_Editor/LumaStudio/build/CMakeFiles/LumaStudio.dir
+/Users/angel/Downloads/LumaStudio_Editor/LumaStudio/build/CMakeFiles/edit_cache.dir
+/Users/angel/Downloads/LumaStudio_Editor/LumaStudio/build/CMakeFiles/rebuild_cache.dir
+/Users/angel/Downloads/LumaStudio_Editor/LumaStudio/build/CMakeFiles/LumaStudio_autogen_timestamp_deps.dir
+/Users/angel/Downloads/LumaStudio_Editor/LumaStudio/build/CMakeFiles/LumaStudio_autogen.dir
